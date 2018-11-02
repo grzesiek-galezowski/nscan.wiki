@@ -4,6 +4,8 @@
 
 ## commandline arguments
 
+## Return value
+
 ### Example
 
 # NScan Library
