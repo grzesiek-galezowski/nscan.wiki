@@ -36,13 +36,23 @@ The method will log on console window and throw an exception when a check fails.
 
 A nuget package is available at https://www.nuget.org/packages/NScan.Console/
 
-## commandline arguments
+## How to run it?
 
+You can run the console runner using the syntax:
 
+```
+dotnet NScan.Console.dll -p <<solution path>> -r <<config file path>> 
+```
+
+For example:
+
+``
+dotnet NScan.Console.dll -p C:\Users\myUser\Documents\GitHub\nscan\src\NScan.sln -r nscan.config
+```
 
 ## Return value
 
-### Example
+The console runner returns `-1` when it fails and `0` on success.
 
 # NScan Library
 
