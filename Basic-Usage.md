@@ -28,11 +28,17 @@ e.g.
 NScanAnalyze(@"C:\Users\myUser\Documents\GitHub\nscan\src\NScan.sln", @"C:\Users\myUser\Documents\GitHub\nscan\nscan.config");
 ```
 
+The method will log on console window and throw an exception when a check fails.
+
 # NScan Console Runner
 
 ## How to get it?
 
+A nuget package is available at https://www.nuget.org/packages/NScan.Console/
+
 ## commandline arguments
+
+
 
 ## Return value
 
