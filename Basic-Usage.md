@@ -46,7 +46,7 @@ dotnet NScan.Console.dll -p <<solution path>> -r <<config file path>>
 
 For example:
 
-``
+```
 dotnet NScan.Console.dll -p C:\Users\myUser\Documents\GitHub\nscan\src\NScan.sln -r nscan.config
 ```
 
