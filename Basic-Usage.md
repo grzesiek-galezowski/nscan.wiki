@@ -1,3 +1,9 @@
+# NScan Cake Addin
+
+## How to get it?
+
+## API
+
 # NScan Console Runner
 
 ## How to get it?
@@ -13,14 +19,4 @@
 ## How to get it?
 
 ## Entry point
-
-# NScan Cake Addin
-
-## How to get it?
-
-## API
-
-
-
-
 
