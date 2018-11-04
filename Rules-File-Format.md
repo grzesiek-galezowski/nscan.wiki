@@ -17,6 +17,8 @@ where:
 * `<<dependency type>>` is either "project", "assembly" or "package"
 * `<<dependency name glob>>` is a dependency name pattern in glob format
 
+Two things worth remembering:
+
 * The glob matching is case-sensitive.
 * Splitting a single rule into several lines is not supported.
 
