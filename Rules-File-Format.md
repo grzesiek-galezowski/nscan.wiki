@@ -20,7 +20,13 @@ where:
 Two things worth remembering:
 
 * The glob matching is case-sensitive.
-* Splitting a single rule into several lines is not supported.
+* Splitting a single rule definition into several lines is not supported, so you can't write something like:
+
+  ```
+  *Domain* 
+  independentOf 
+  project:*Persistence*
+  ```
 
 ## Example for project dependencies:
 
