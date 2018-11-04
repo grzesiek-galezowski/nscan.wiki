@@ -9,7 +9,7 @@ in your cake build script, use the following preprocessor directive:
 or, if you prefer a specific version:
 
 ```csharp
-#addin nuget:?package=Cake.NScan&version=2.0.4&loaddependencies=true
+#addin nuget:?package=Cake.NScan&version=0.5.0&loaddependencies=true
 ```
 
 # API
