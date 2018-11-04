@@ -16,6 +16,6 @@ For example:
 dotnet NScan.Console.dll -p C:\Users\myUser\Documents\GitHub\nscan\src\NScan.sln -r nscan.config
 ```
 
-## Return value
+# Return value
 
 The console runner returns `-1` when it fails and `0` on success.
