@@ -1,4 +1,9 @@
-# Allowed syntax:
+The rules file can be placed anywhere and called anyhow. The only requirements for the file are:
+
+1. The path to the rule file must be passed to NScan.
+1. The file must be written according to syntax specified below.
+
+# Rules file syntax:
 
 Each rule is described by a line using the following format:
 
