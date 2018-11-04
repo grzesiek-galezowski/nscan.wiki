@@ -13,9 +13,9 @@ Each rule is described by a line using the following format:
 
 where:
 
-* <<project assembly name glob>> is a depending project assembly name pattern in glob format
-* <<dependency type>> is either "project", "assembly" or "package"
-* <<dependency name glob>> is a dependency name pattern in glob format
+* `<<project assembly name glob>>` is a depending project assembly name pattern in glob format
+* `<<dependency type>>` is either "project", "assembly" or "package"
+* `<<dependency name glob>>` is a dependency name pattern in glob format
 
 * The glob matching is case-sensitive.
 * Splitting a single rule into several lines is not supported.
