@@ -14,7 +14,7 @@ Each rule is described by a line using the following format:
 * The glob matching is case-sensitive.
 * Splitting a single rule into several lines is not supported.
 
-# Example for project dependencies:
+## Example for project dependencies:
 
 ```
 *Domain* independentOf project:*Persistence*
@@ -23,13 +23,13 @@ Each rule is described by a line using the following format:
 It is important to note that the dependency pattern describes project's assembly name, not project name.
 
 
-# Example for package dependencies:
+## Example for package dependencies:
 
 ```
 *Domain* independentOf package:*xunit*
 ```
 
-# Example for assembly dependencies:
+## Example for assembly dependencies:
 
 ```
 *Domain* independentOf assembly:*ThirdPartyAssembly*
