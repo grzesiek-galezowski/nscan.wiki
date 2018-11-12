@@ -1,3 +1,7 @@
+:toc:
+
+'''
+
 The rules file can be placed anywhere and called anyhow. The only requirements for the file are:
 
 1. The path to the rule file must be passed to NScan.
@@ -13,20 +17,20 @@ Each rule is described by a line using the following format:
 
 where:
 
-* `<<project assembly name glob>>` is a depending project assembly name pattern in glob format
-* `<<dependency type>>` is either "project", "assembly" or "package"
-* `<<dependency name glob>>` is a dependency name pattern in glob format
+* \<<project assembly name glob>> is a depending project assembly name pattern in glob format
+* \<<dependency type>> is either "project", "assembly" or "package"
+* \<<dependency name glob>> is a dependency name pattern in glob format
 
 Two things worth remembering:
 
 * The glob matching is case-sensitive.
 * Splitting a single rule definition into several lines is not supported, so you can't write something like:
 
-  ```
-  *Domain* 
-  independentOf 
-  project:*Persistence*
-  ```
+```
+*Domain* 
+independentOf 
+project:*Persistence*
+```
 
 ## Example for project dependencies:
 
@@ -58,7 +62,7 @@ It is important to note that the dependency pattern describes project's assembly
 
 # Specifying exclusions
 
-NScan syntax also supports pattern exclusions in addition to the `<<project assembly name glob>>`. 
+NScan syntax also supports pattern exclusions in addition to the \<<project assembly name glob>>++. 
 The syntax is:
 
 ```
