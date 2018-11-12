@@ -5,3 +5,8 @@ NScan comes in three forms:
 * [NScan .NET Standard 2.0 Library](https://github.com/grzesiek-galezowski/nscan/wiki/.NET-Standard-Library)
 * [Cake build system addin](https://github.com/grzesiek-galezowski/nscan/wiki/Cake-Addin)
 * [Console runner](https://github.com/grzesiek-galezowski/nscan/wiki/Console-Runner)
+
+It may be that NScan does not meet your needs. In such case, take a look at the following alternatives:
+
+* [Convention Tests](https://github.com/TestStack/TestStack.ConventionTests) - contrary to NScan, it typically works on assemblies and requires loading them into the code. 
+* [NSDepCop](https://marketplace.visualstudio.com/items?itemName=FerencVizkeleti.NsDepCopVS2017-CodedependencycheckerforC) - a plugin for Visual Studio that allows per-project configuration and works on namespaces.
