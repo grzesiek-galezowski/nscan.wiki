@@ -55,3 +55,18 @@ It is important to note that the dependency pattern describes project's assembly
 ```
 *Domain* independentOf assembly:*ThirdPartyAssembly*
 ```
+
+# Specifying exclusions
+
+NScan syntax also supports pattern exclusions in addition to the <<project assembly name glob>>. 
+The syntax is:
+
+```
+<<project assembly name glob>> except <<excluded assembly name glob>> independentOf <<dependency type>>:<<dependency name glob>>
+```
+
+The exclusion syntax allows saying things like: "I want all except test projects independent of composition root project". In NScan syntax, this can be written as:
+
+```
+* except *Tests* independentOf *CompositionRoot*
+```
