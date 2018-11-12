@@ -58,7 +58,7 @@ It is important to note that the dependency pattern describes project's assembly
 
 # Specifying exclusions
 
-NScan syntax also supports pattern exclusions in addition to the <<project assembly name glob>>. 
+NScan syntax also supports pattern exclusions in addition to the `<<project assembly name glob>>`. 
 The syntax is:
 
 ```
