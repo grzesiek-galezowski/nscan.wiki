@@ -8,6 +8,6 @@ NScan comes in three forms:
 
 It may be that NScan does not meet your needs. In such case, take a look at the following alternatives:
 
-* [Convention Tests](https://github.com/TestStack/TestStack.ConventionTests) - contrary to NScan, it typically works on assemblies and requires loading them into the code.
+* [Convention Tests](https://github.com/TestStack/TestStack.ConventionTests) - contrary to NScan, it typically works on assemblies (as a part of test suite) and requires loading them into the code.
 * [NSDepCop](https://marketplace.visualstudio.com/items?itemName=FerencVizkeleti.NsDepCopVS2017-CodedependencycheckerforC) - a plugin for Visual Studio that allows per-project configuration and works on namespaces. Also allows integration with MSBuild
 * [ndepend](https://www.ndepend.com/) - a commercial workhorse for dependency and technical debt management. Includes a console version to run on a build server.
