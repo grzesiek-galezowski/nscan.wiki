@@ -9,9 +9,9 @@ The rules file can be placed anywhere and called anyhow. The only requirements f
 
 # Rules file syntax:
 
-## Project dependency rules
+Each rule is described by a single line using a format depending on rule type:
 
-Each rule is described by a line using the following format:
+## _Independent of_ rule for projects
 
 ```
 <<project assembly name glob>> independentOf <<dependency type>>:<<dependency name glob>>
@@ -62,7 +62,7 @@ It is important to note that the dependency pattern describes project's assembly
 *Domain* independentOf assembly:*ThirdPartyAssembly*
 ```
 
-## Project scoped rules
+## _Has correct namespaces_ rule for projects
 
 NScan supports a rule for checking whether all project files contain correct namespace. This rule can be enables by writing:
 
