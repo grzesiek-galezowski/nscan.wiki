@@ -62,7 +62,7 @@ It is important to note that the dependency pattern describes project's assembly
 *Domain* independentOf assembly:*ThirdPartyAssembly*
 ```
 
-# Project scoped rules
+## Project scoped rules
 
 NScan supports a rule for checking whether all project files contain correct namespace. This rule can be enables by writing:
 
@@ -76,7 +76,7 @@ To apply this rule to all projects in a solution, simply write:
 * hasCorrectNamespaces
 ```
 
-# Specifying exclusions
+## Specifying exclusions
 
 NScan syntax also supports pattern exclusions in addition to the \<<project assembly name glob>>++. 
 The syntax is:
