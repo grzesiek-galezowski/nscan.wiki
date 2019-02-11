@@ -82,6 +82,7 @@ This rule allows to check whether there are circular dependencies between namesp
 
 1. It is highly advised to use this rule together with hasCorrectNamespaces, otherwise the results will be hard to interpret or make sense of.
 1. The rule assumes a convention where there is a single namespace per file and that all usings in this file are dependencies of that namespace. This is important, as C# by itself does not enforce any such convention.
+1. As C# does not mandate using parent namespace from a child namespace, circular references between those will typically not be found by NScan.
 
 This rule can be enables by writing:
 
