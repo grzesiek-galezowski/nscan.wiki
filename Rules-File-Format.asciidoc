@@ -98,6 +98,25 @@ To apply this rule to all projects in a solution, simply write:
 
 Note that while the rule can be applied to many projects, it scopes the cycle detection only to the processed projects (i.e. it does not find any cycles across projects).
 
+## _Has methods decorated with attributes_ rule for projects
+
+NScan supports a rule for checking whether specified methods are decorated with attributes. This can be useful to e.g. check whether all test methods are decorated with test runner attributes. The syntax is:
+
+```
+<<project assembly name glob>> hasAttributesOn <<class inclusion glob>>:<<method inclusion glob>>
+```
+
+To apply this rule to all projects in a solution, simply use `*` in place of `<<project assembly name glob>>`.
+
+Example:
+
+```
+*Tests hasAttributesOn *Tests:Test*
+```
+
+Which says: *In every project ending with the word "Test", in every class which name ends with "Tests", each method which name starts with "Test" must be decorated with an attribute*.
+
+
 ## Specifying exclusions
 
 NScan syntax also supports pattern exclusions in addition to the \<<project assembly name glob>>++. 
