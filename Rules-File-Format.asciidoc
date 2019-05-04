@@ -106,7 +106,7 @@ NScan supports a rule for checking whether specified methods are decorated with 
 <<project assembly name glob>> hasAttributesOn <<class inclusion glob>>:<<method inclusion glob>>
 ```
 
-To apply this rule to all projects in a solution, simply use `*` in place of `<<project assembly name glob>>`.
+To apply this rule to all projects in a solution, simply use `*` in place of `\<<project assembly name glob>>`.
 
 Example:
 
@@ -119,7 +119,7 @@ Which says: *In every project ending with the word "Test", in every class which 
 
 ## Specifying exclusions
 
-NScan syntax also supports pattern exclusions in addition to the \<<project assembly name glob>>++. 
+NScan syntax also supports pattern exclusions in addition to the \<<project assembly name glob>>. 
 The syntax is:
 
 ```
