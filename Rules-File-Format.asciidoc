@@ -121,6 +121,14 @@ Which says: *In every project ending with the word "Test", in every class which 
 You can enforce target framework (useful e.g. if your solution is a collection of standalone projects):
 
 ```
+<<project assembly name glob>> hasTargetFramework <<framework moniker>>
+```
+
+For a list of monikers, see https://docs.microsoft.com/en-us/dotnet/standard/frameworks
+
+Example:
+
+```
 * except *Tests hasTargetFramework netstandard.2.1
 *Tests hasTargetFramework net5.0
 ```
