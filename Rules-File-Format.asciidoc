@@ -116,6 +116,14 @@ Example:
 
 Which says: *In every project ending with the word "Test", in every class which name ends with "Tests", each method which name starts with "Test" must be decorated with an attribute*.
 
+## _Has target framework_ rule for projects
+
+You can enforce target framework (useful e.g. if your solution is a collection of standalone projects):
+
+```
+* except *Tests hasTargetFramework netstandard.2.1
+*Tests hasTargetFramework net5.0
+```
 
 ## Specifying exclusions
 
