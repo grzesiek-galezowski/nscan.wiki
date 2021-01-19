@@ -116,7 +116,22 @@ Example:
 
 Which says: *In every project ending with the word "Test", in every class which name ends with "Tests", each method which name starts with "Test" must be decorated with an attribute*.
 
-## _Has target framework_ rule for projects
+## _Has property_ rule for projects
+
+You can enforce your csproj property value (a member of a property group) using the following syntax:
+
+```
+<<project assembly name glob>> hasProperty <<property name>>:<<property value>>
+```
+
+Example:
+
+```
+* hasProperty Nullable:enable
+* hasProperty WarningsAsErrors:nullable
+```
+
+## _Has target framework_ rule for projects (Deprecated - use the hasProperty rule)
 
 You can enforce target framework (useful e.g. if your solution is a collection of standalone projects):
 
